@@ -8,10 +8,10 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <a href="#" className="font-serif text-3xl tracking-wide text-background">
-              Lumière
+              Glow Hair Studio
             </a>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-background/70">
-              A sanctuary of quiet luxury where artistry and elegance converge. Experience personalized hair care in an atmosphere of refined sophistication.
+              A studio dedicated to keeping your hair glowing. Experience personalized hair care in an atmosphere of welcoming energy.
             </p>
             <div className="mt-6 flex gap-4">
               <a
@@ -51,15 +51,15 @@ export function Footer() {
             <div className="mt-4 space-y-3 text-sm text-background/70">
               <a href="#" className="flex items-center gap-3 hover:text-background transition-colors">
                 <MapPin size={16} />
-                <span>142 Madison Avenue<br />New York, NY 10016</span>
+                <span>261 Hazel Street</span>
               </a>
-              <a href="tel:+12125551234" className="flex items-center gap-3 hover:text-background transition-colors">
+              <a href="tel:7054704569" className="flex items-center gap-3 hover:text-background transition-colors">
                 <Phone size={16} />
-                <span>(212) 555-1234</span>
+                <span>705.470.4569</span>
               </a>
-              <a href="mailto:hello@lumieresalon.com" className="flex items-center gap-3 hover:text-background transition-colors">
+              <a href="mailto:info@glowhairstudio.com" className="flex items-center gap-3 hover:text-background transition-colors">
                 <Mail size={16} />
-                <span>hello@lumieresalon.com</span>
+                <span>info@glowhairstudio.com</span>
               </a>
             </div>
           </div>
@@ -67,7 +67,7 @@ export function Footer() {
 
         <div className="mt-16 border-t border-background/20 pt-8">
           <p className="text-center text-xs text-background/50">
-            &copy; {new Date().getFullYear()} Lumière Salon. All rights reserved.
+            &copy; {new Date().getFullYear()} Glow Hair Studio. All rights reserved.
           </p>
         </div>
       </div>

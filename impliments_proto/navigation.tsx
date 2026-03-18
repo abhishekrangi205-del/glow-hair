@@ -39,7 +39,7 @@ export function Navigation() {
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
           <a href="#" className="font-serif text-2xl tracking-wide text-foreground">
-            Lumière
+            Glow Hair Studio
           </a>
 
           {/* Desktop Navigation */}

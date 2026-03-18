@@ -7,7 +7,7 @@ export function Hero({ onBookClick }: { onBookClick: () => void }) {
       <div className="absolute inset-0">
         <img
           src="/images/hero-salon.jpg"
-          alt="Lumière Salon interior"
+          alt="Glow Hair Studio interior"
           className="h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-foreground/30" />
@@ -24,7 +24,7 @@ export function Hero({ onBookClick }: { onBookClick: () => void }) {
           meets artistry
         </h1>
         <p className="mt-6 max-w-md text-lg leading-relaxed text-background/90">
-          Experience personalized hair care in an atmosphere of quiet luxury and timeless sophistication.
+          Experience personalized hair care in a welcoming atmosphere of vibrant energy and style.
         </p>
         <button
           onClick={onBookClick}

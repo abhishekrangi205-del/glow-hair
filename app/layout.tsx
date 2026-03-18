@@ -13,8 +13,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Lumière Salon | Boutique Hair Studio',
-  description: 'Experience quiet luxury at Lumière Salon. Expert stylists, personalized service, and timeless elegance in the heart of the city.',
+  title: 'Glow Hair Studio',
+  description: 'Experience professional hair care at Glow Hair Studio. Expert stylists, personalized service, and a welcoming atmosphere.',
   generator: 'v0.app',
   icons: {
     icon: [

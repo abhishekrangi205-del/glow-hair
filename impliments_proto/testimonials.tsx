@@ -1,6 +1,6 @@
 const testimonials = [
   {
-    quote: "Lumière has completely transformed my relationship with my hair. The attention to detail and personalized approach makes every visit feel like a retreat.",
+    quote: "Glow Hair Studio has completely transformed my relationship with my hair. The attention to detail and personalized approach makes every visit feel like a retreat.",
     author: "Charlotte M.",
     location: "Manhattan",
   },
